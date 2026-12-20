@@ -1,3 +1,8 @@
+> **Problem:** Management data sits in raw operational systems, hard to turn into decisions.
+> **Solution:** An analytics dashboard plus multi-department AI advisors that answer business questions over live operational data.
+> **Stack:** Supabase · PostgreSQL · n8n · OpenAI · TypeScript · REST APIs
+> **Built by:** [Yahya Nada](https://www.linkedin.com/in/yahya-nada/) — AI Specialist, Al Khobar, Saudi Arabia
+
 # 🧠 Enterprise AI Advisory & Analytics Platform
 
 An enterprise AI decision-support platform combining a **business analytics dashboard**, a **multi-department AI advisory interface**, and an **n8n-powered Marketing AI Advisor** connected to business data through Supabase and PostgreSQL.
